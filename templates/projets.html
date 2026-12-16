@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Projets - Portfolio</title>
-  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23202122'/%3E%3Cpath d='M4 24H11V8H18V24H25V8H28' fill='none' stroke='%23ffa91f' stroke-width='3'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="style.css" />
 </head>
-<body class="w3-black">
+<body>
   <nav class="header-nav">
     <h2>Mon Portfolio</h2>
     <ul>
@@ -20,32 +20,32 @@
     </ul>
   </nav>
 
-  <div class="w3-main" id="main">
-    <div class="w3-container w3-padding-32">
-      <h2 class="w3-text-white">Projets</h2>
-      <p class="w3-text-light-grey">Découvrez ici les projets que j'ai réalisé au cours de ma formation.</p>
+  <main id="main">
+    <div class="page">
+      <h2>Projets</h2>
+      <p>Découvrez ici les projets que j'ai réalisé au cours de ma formation.</p>
 
       <div class="project-row">
 
-        <div class="project-card w3-hover-shadow" onclick="openProjectModal(this)" data-project-id="1">
+        <div class="project-card" onclick="openProjectModal(this)" data-project-id="1">
           <div class="project-photo">
-            <img style="width: 100%; height: 100%; object-fit: cover; border-radius: 12px;" src="../pictures/SAE21-2.png">
+            <img src="../pictures/SAE21-2.png">
           </div>
           <h4>Réseau</h4>
           <p>Construire un réseau informatique pour une petite structure</p>
         </div>
 
-        <div class="project-card w3-hover-shadow" onclick="openProjectModal(this)" data-project-id="2">
+        <div class="project-card" onclick="openProjectModal(this)" data-project-id="2">
           <div class="project-photo">
-            <img style="width: 100%; height: 100%; object-fit: cover; border-radius: 12px;" src="../pictures/INTERVIEW.jpg">
+            <img src="../pictures/INTERVIEW.jpg">
           </div>
           <h4>Communication</h4>
           <p>Interview d'un professionel</p>
         </div>
 
-        <div class="project-card w3-hover-shadow" onclick="openProjectModal(this)" data-project-id="3">
+        <div class="project-card" onclick="openProjectModal(this)" data-project-id="3">
           <div class="project-photo">
-            <img style="width: 100%; height: 100%; object-fit: cover; border-radius: 12px;" src="../pictures/TAS.png">
+            <img src="../pictures/TAS.png">
           </div>
           <h4>Sytèmes embarqués</h4>
           <p>Traiter des données et mettre en place une solutions informatique pour l'entreprise</p>
@@ -55,9 +55,9 @@
 
       <div class="project-row">
 
-        <div class="project-card w3-hover-shadow" onclick="openProjectModal(this)" data-project-id="4">
+        <div class="project-card" onclick="openProjectModal(this)" data-project-id="4">
           <div class="project-photo">
-            <img style="width: 100%; height: 100%; object-fit: cover; border-radius: 12px;" src="#">
+            <img src="#">
           </div>
           <h4>Domaine</h4>
           <p>Intitulé du projet</p>
@@ -77,7 +77,7 @@
         <!-- Le contenu du projet s'affichera ici dynamiquement -->
       </div>
     </div>
-  </div>
+  </main>
 
   <script src="script.js"></script>
 </body>

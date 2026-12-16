@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Portfolio - Accueil</title>
-  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23202122'/%3E%3Cpath d='M4 24H11V8H18V24H25V8H28' fill='none' stroke='%23ffa91f' stroke-width='3'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="templates/style.css" />
 </head>
-<body class="w3-black">
+<body>
   <nav class="header-nav">
     <h2>Mon Portfolio</h2>
     <ul>
@@ -20,76 +20,77 @@
     </ul>
   </nav>
 
-  <div class="w3-main" id="main">
-    <div class="w3-container w3-padding-32 hero-section">
-      <div class="w3-row-padding">
-        <div class="w3-half">
+  <main id="main">
+    <div class="hero-section">
+      <div class="hero-copy">
           <span class="top-label">Bonjour, bienvenue sur mon site web !</span>
-          <h1 class="w3-xxlarge w3-text-white">Je suis Clément MICHEL</h1>
-          <p class="w3-large">Étudiant en <strong>BUT Réseaux et Télécommunications</strong>, ce sont ces technologies <em>de l'ombre</em> qui me passionnent et me poussent à mettre ma rigueur et ma polyvalence au service de projets innovants.</em></p>
-          <p class="w3-text-light-grey">Curieux et motivé, je cherche à approfondir mes connaissances en réseaux, cybersécurité et technologies émergentes pour toujours en apprendre plus.</p>
+          <h1>Je suis Clément MICHEL</h1>
+          <p>Étudiant en <strong>BUT Réseaux et Télécommunications</strong>, ce sont ces technologies <em>de l'ombre</em> qui me passionnent et me poussent à mettre ma rigueur et ma polyvalence au service de projets innovants.</p>
+          <p>Curieux et motivé, je cherche à approfondir mes connaissances en réseaux, cybersécurité et technologies émergentes pour toujours en apprendre plus.</p>
           <div class="cta-buttons">
-            <a href="templates/contact.html" class="w3-button w3-pink w3-hover-black">Contactez-moi ici</a>
-            <a href="templates/cv.html" class="w3-button w3-black w3-border w3-border-pink w3-hover-pink">Téléchargez mon CV</a>
+            <a href="templates/contact.html" class="btn btn-primary">Contactez-moi ici</a>
+            <a href="templates/cv.html" class="btn">Téléchargez mon CV</a>
           </div>
+      </div>
+      <div class="photo-block">
+        <div class="photo-placeholder">
+          <img src="pictures/IMG_20251212_102615.jpg">
         </div>
-        <div class="w3-half photo-block">
-          <div class="photo-placeholder w3-center w3-display-container">
-            <img style="width: 100%; height: 100%; object-fit: cover; border-radius: 24px;" src="pictures/IMG_20251212_102615.jpg">
-          </div>
-        </div>
+        <div class="meter" aria-hidden="true"><i></i><i></i></div>
       </div>
     </div>
 
-    <section class="w3-container w3-padding-large">
-      <div class="w3-row-padding w3-margin-top">
-        <div class="w3-third w3-margin-bottom">
-          <div class="w3-card w3-padding w3-hover-shadow" style="background: rgba(255, 45, 149, 0.08); border: 1px solid rgba(255, 45, 149, 0.18); border-radius: 20px;">
-            <h3>Compétences</h3>
-            <p>
-              <ul>
-                <li>Réseaux (Routage OSPF, EIGRP, DHCP, DNS, NAT, ACL, VLAN, VLSM, IPv4/IPv6, HSRP, STP, ASA)</li>
-                <li>DevWeb</li>
-                <li>Anglais (C1) / Allemand (DSDII C1)</li>
-              </ul>
-            </p>
-          </div>
-        </div>
-        <div class="w3-third w3-margin-bottom">
-          <div class="w3-card w3-padding w3-hover-shadow" style="background: rgba(255, 45, 149, 0.08); border: 1px solid rgba(255, 45, 149, 0.18); border-radius: 20px;">
-            <h3>Soft Skills</h3>
-            <p>
-              <ul>
-                <li>Polyvalence</li>
-                <li>Rigueur</li>
-                <li>Travail d'équipe</li>
-                <li>Curiosité</li>
-                <li>Autonomie</li>
-              </ul>
-            </p>
-          </div>
-        </div>
-        <div class="w3-third w3-margin-bottom">
-          <div class="w3-card w3-padding w3-hover-shadow" style="background: rgba(255, 45, 149, 0.08); border: 1px solid rgba(255, 45, 149, 0.18); border-radius: 20px;">
-            <h3>Passions</h3>
-            <p>
-              <ul>
-                <li>Informatique</li>
-                <li>Ingénérie sonore / mixage </li>
-                <li>Automobile</li>
-                <li>Horlogerie</li>
-                <li>Airsoft</li>
-              </ul>
-            </p>
-          </div>
-        </div>
+  <div class="scope-wrap"><div class="scope">
+  <svg class="trace" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <line class="trace-axis" x1="0" y1="40" x2="1200" y2="40"/>
+    <path class="trace-line" d="M0.0,40.0 L2.5,37.3 L5.0,34.6 L7.5,32.0 L10.0,29.4 L12.5,27.0 L15.0,24.7 L17.5,22.6 L20.0,20.7 L22.5,19.0 L25.0,17.5 L27.5,16.2 L30.0,15.3 L32.5,14.6 L35.0,14.1 L37.5,14.0 L40.0,14.1 L42.5,14.6 L45.0,15.3 L47.5,16.2 L50.0,17.5 L52.5,19.0 L55.0,20.7 L57.5,22.6 L60.0,24.7 L62.5,27.0 L65.0,29.4 L67.5,32.0 L70.0,34.6 L72.5,37.3 L75.0,40.0 L77.5,42.7 L80.0,45.4 L82.5,48.0 L85.0,50.6 L87.5,53.0 L90.0,55.3 L92.5,57.4 L95.0,59.3 L97.5,61.0 L100.0,62.5 L102.5,63.8 L105.0,64.7 L107.5,65.4 L110.0,65.9 L112.5,66.0 L115.0,65.9 L117.5,65.4 L120.0,64.7 L122.5,63.8 L125.0,62.5 L127.5,61.0 L130.0,59.3 L132.5,57.4 L135.0,55.3 L137.5,53.0 L140.0,50.6 L142.5,48.0 L145.0,45.4 L147.5,42.7 L150.0,40.0 L152.5,37.3 L155.0,34.6 L157.5,32.0 L160.0,29.4 L162.5,27.0 L165.0,24.7 L167.5,22.6 L170.0,20.7 L172.5,19.0 L175.0,17.5 L177.5,16.2 L180.0,15.3 L182.5,14.6 L185.0,14.1 L187.5,14.0 L190.0,14.1 L192.5,14.6 L195.0,15.3 L197.5,16.2 L200.0,17.5 L202.5,19.0 L205.0,20.7 L207.5,22.6 L210.0,24.7 L212.5,27.0 L215.0,29.4 L217.5,32.0 L220.0,34.6 L222.5,37.3 L225.0,40.0 L227.5,42.7 L230.0,45.4 L232.5,48.0 L235.0,50.6 L237.5,53.0 L240.0,55.3 L242.5,57.4 L245.0,59.3 L247.5,61.0 L250.0,62.5 L252.5,63.8 L255.0,64.7 L257.5,65.4 L260.0,65.9 L262.5,66.0 L265.0,65.9 L267.5,65.4 L270.0,64.7 L272.5,63.8 L275.0,62.5 L277.5,61.0 L280.0,59.3 L282.5,57.4 L285.0,55.3 L287.5,53.0 L290.0,50.6 L292.5,48.0 L295.0,45.4 L297.5,42.7 L300.0,40.0 L300.0,40.0 L337.5,14.0 L412.5,66.0 L450.0,40.0 L487.5,14.0 L562.5,66.0 L600.0,40.0 L600.0,40.0 L675.0,14.0 L675.0,66.0 L750.0,40.0 L825.0,14.0 L825.0,66.0 L900.0,40.0 L900.0,40.0 L900.0,14.0 L975.0,14.0 L975.0,66.0 L1050.0,66.0 L1050.0,40.0 L1050.0,14.0 L1125.0,14.0 L1125.0,66.0 L1200.0,66.0 L1200.0,40.0"/>
+  </svg>
+  </div></div>
+
+    <section class="home-modules">
+      <div class="home-rack">
+      <div class="device">
+        <h3>Compétences</h3>
+        <ul>
+          <li>Réseaux (Routage OSPF, EIGRP, DHCP, DNS, NAT, ACL, VLAN, VLSM, IPv4/IPv6, HSRP, STP, ASA)</li>
+          <li>DevWeb</li>
+          <li>Anglais (C1) / Allemand (DSDII C1)</li>
+        </ul>
+      </div>
+      <div class="device">
+        <h3>Soft Skills</h3>
+        <ul>
+          <li>Polyvalence</li>
+          <li>Rigueur</li>
+          <li>Travail d'équipe</li>
+          <li>Curiosité</li>
+          <li>Autonomie</li>
+        </ul>
+      </div>
+      <div class="device">
+        <h3>Passions</h3>
+        <ul>
+          <li>Informatique</li>
+          <li>Ingénérie sonore / mixage </li>
+          <li>Automobile</li>
+          <li>Horlogerie</li>
+          <li>Airsoft</li>
+        </ul>
+      </div>
       </div>
     </section>
 
-    <section class="w3-container w3-padding-large footer-section">
-      <p class="w3-text-light-grey">Explorez mes pages pour découvrir mes projets, mes compétences et mes expériences. N'hésitez pas à me contacter pour en savoir plus.</p>
+    <div class="clip-wrap">
+      <div class="clip">
+        <svg class="clipwave" viewBox="0 0 1200 88" preserveAspectRatio="none" aria-hidden="true" focusable="false"><line x1="0" y1="44" x2="1200" y2="44"/><rect x="0.0" y="12.4" width="4.6" height="63.2"/><rect x="7.1" y="13.0" width="4.6" height="61.9"/><rect x="14.3" y="19.5" width="4.6" height="48.9"/><rect x="21.4" y="27.4" width="4.6" height="33.2"/><rect x="28.6" y="31.7" width="4.6" height="24.7"/><rect x="35.7" y="31.2" width="4.6" height="25.6"/><rect x="42.9" y="26.6" width="4.6" height="34.8"/><rect x="50.0" y="30.6" width="4.6" height="26.8"/><rect x="57.1" y="34.6" width="4.6" height="18.8"/><rect x="64.3" y="37.4" width="4.6" height="13.3"/><rect x="71.4" y="35.4" width="4.6" height="17.1"/><rect x="78.6" y="34.8" width="4.6" height="18.4"/><rect x="85.7" y="18.8" width="4.6" height="50.4"/><rect x="92.9" y="26.5" width="4.6" height="35.0"/><rect x="100.0" y="29.9" width="4.6" height="28.1"/><rect x="107.1" y="30.7" width="4.6" height="26.7"/><rect x="114.3" y="32.1" width="4.6" height="23.8"/><rect x="121.4" y="34.6" width="4.6" height="18.9"/><rect x="128.6" y="33.7" width="4.6" height="20.6"/><rect x="135.7" y="34.5" width="4.6" height="19.1"/><rect x="142.9" y="34.8" width="4.6" height="18.4"/><rect x="150.0" y="36.0" width="4.6" height="16.0"/><rect x="157.1" y="38.1" width="4.6" height="11.7"/><rect x="164.3" y="38.2" width="4.6" height="11.6"/><rect x="171.4" y="11.0" width="4.6" height="66.0"/><rect x="178.6" y="12.4" width="4.6" height="63.2"/><rect x="185.7" y="20.0" width="4.6" height="47.9"/><rect x="192.9" y="29.3" width="4.6" height="29.4"/><rect x="200.0" y="30.8" width="4.6" height="26.4"/><rect x="207.1" y="29.7" width="4.6" height="28.7"/><rect x="214.3" y="26.8" width="4.6" height="34.5"/><rect x="221.4" y="32.5" width="4.6" height="23.1"/><rect x="228.6" y="35.2" width="4.6" height="17.7"/><rect x="235.7" y="34.8" width="4.6" height="18.4"/><rect x="242.9" y="34.6" width="4.6" height="18.8"/><rect x="250.0" y="36.0" width="4.6" height="16.0"/><rect x="257.1" y="21.1" width="4.6" height="45.8"/><rect x="264.3" y="25.4" width="4.6" height="37.3"/><rect x="271.4" y="28.1" width="4.6" height="31.8"/><rect x="278.6" y="30.8" width="4.6" height="26.3"/><rect x="285.7" y="34.2" width="4.6" height="19.6"/><rect x="292.9" y="35.1" width="4.6" height="17.7"/><rect x="300.0" y="31.1" width="4.6" height="25.8"/><rect x="307.1" y="33.6" width="4.6" height="20.8"/><rect x="314.3" y="36.1" width="4.6" height="15.9"/><rect x="321.4" y="38.3" width="4.6" height="11.4"/><rect x="328.6" y="36.9" width="4.6" height="14.2"/><rect x="335.7" y="36.3" width="4.6" height="15.3"/><rect x="342.9" y="12.5" width="4.6" height="63.1"/><rect x="350.0" y="15.1" width="4.6" height="57.7"/><rect x="357.1" y="20.0" width="4.6" height="47.9"/><rect x="364.3" y="26.2" width="4.6" height="35.7"/><rect x="371.4" y="30.0" width="4.6" height="27.9"/><rect x="378.6" y="31.3" width="4.6" height="25.3"/><rect x="385.7" y="29.1" width="4.6" height="29.9"/><rect x="392.9" y="31.0" width="4.6" height="26.1"/><rect x="400.0" y="33.2" width="4.6" height="21.6"/><rect x="407.1" y="35.1" width="4.6" height="17.7"/><rect x="414.3" y="36.9" width="4.6" height="14.1"/><rect x="421.4" y="36.4" width="4.6" height="15.1"/><rect x="428.6" y="18.5" width="4.6" height="51.0"/><rect x="435.7" y="24.5" width="4.6" height="38.9"/><rect x="442.9" y="29.5" width="4.6" height="29.1"/><rect x="450.0" y="33.0" width="4.6" height="22.0"/><rect x="457.1" y="32.8" width="4.6" height="22.4"/><rect x="464.3" y="33.4" width="4.6" height="21.3"/><rect x="471.4" y="31.4" width="4.6" height="25.2"/><rect x="478.6" y="35.8" width="4.6" height="16.4"/><rect x="485.7" y="36.4" width="4.6" height="15.1"/><rect x="492.9" y="35.8" width="4.6" height="16.5"/><rect x="500.0" y="36.2" width="4.6" height="15.7"/><rect x="507.1" y="37.7" width="4.6" height="12.6"/><rect x="514.3" y="15.6" width="4.6" height="56.8"/><rect x="521.4" y="14.4" width="4.6" height="59.1"/><rect x="528.6" y="18.0" width="4.6" height="52.1"/><rect x="535.7" y="25.9" width="4.6" height="36.2"/><rect x="542.9" y="32.3" width="4.6" height="23.4"/><rect x="550.0" y="32.0" width="4.6" height="24.0"/><rect x="557.1" y="26.8" width="4.6" height="34.5"/><rect x="564.3" y="30.1" width="4.6" height="27.8"/><rect x="571.4" y="34.5" width="4.6" height="19.1"/><rect x="578.6" y="37.1" width="4.6" height="13.7"/><rect x="585.7" y="35.5" width="4.6" height="17.0"/><rect x="592.9" y="34.8" width="4.6" height="18.4"/><rect x="600.0" y="18.9" width="4.6" height="50.3"/><rect x="607.1" y="26.8" width="4.6" height="34.4"/><rect x="614.3" y="29.7" width="4.6" height="28.7"/><rect x="621.4" y="30.6" width="4.6" height="26.8"/><rect x="628.6" y="32.2" width="4.6" height="23.6"/><rect x="635.7" y="34.8" width="4.6" height="18.4"/><rect x="642.9" y="33.3" width="4.6" height="21.4"/><rect x="650.0" y="34.2" width="4.6" height="19.6"/><rect x="657.1" y="34.8" width="4.6" height="18.4"/><rect x="664.3" y="36.2" width="4.6" height="15.5"/><rect x="671.4" y="38.5" width="4.6" height="11.0"/><rect x="678.6" y="37.8" width="4.6" height="12.4"/><rect x="685.7" y="14.1" width="4.6" height="59.7"/><rect x="692.9" y="14.7" width="4.6" height="58.6"/><rect x="700.0" y="19.3" width="4.6" height="49.5"/><rect x="707.1" y="27.1" width="4.6" height="33.8"/><rect x="714.3" y="30.4" width="4.6" height="27.1"/><rect x="721.4" y="30.7" width="4.6" height="26.5"/><rect x="728.6" y="27.5" width="4.6" height="33.0"/><rect x="735.7" y="32.4" width="4.6" height="23.2"/><rect x="742.9" y="34.3" width="4.6" height="19.4"/><rect x="750.0" y="34.7" width="4.6" height="18.5"/><rect x="757.1" y="35.1" width="4.6" height="17.8"/><rect x="764.3" y="36.4" width="4.6" height="15.1"/><rect x="771.4" y="20.5" width="4.6" height="46.9"/><rect x="778.6" y="24.9" width="4.6" height="38.1"/><rect x="785.7" y="28.1" width="4.6" height="31.7"/><rect x="792.9" y="31.2" width="4.6" height="25.6"/><rect x="800.0" y="34.6" width="4.6" height="18.8"/><rect x="807.1" y="34.7" width="4.6" height="18.5"/><rect x="814.3" y="30.9" width="4.6" height="26.1"/><rect x="821.4" y="33.7" width="4.6" height="20.5"/><rect x="828.6" y="36.4" width="4.6" height="15.1"/><rect x="835.7" y="37.9" width="4.6" height="12.2"/><rect x="842.9" y="36.6" width="4.6" height="14.7"/><rect x="850.0" y="36.3" width="4.6" height="15.3"/><rect x="857.1" y="15.5" width="4.6" height="57.0"/><rect x="864.3" y="18.1" width="4.6" height="51.8"/><rect x="871.4" y="19.1" width="4.6" height="49.9"/><rect x="878.6" y="24.2" width="4.6" height="39.7"/><rect x="885.7" y="29.8" width="4.6" height="28.4"/><rect x="892.9" y="32.7" width="4.6" height="22.6"/><rect x="900.0" y="29.3" width="4.6" height="29.3"/><rect x="907.1" y="30.4" width="4.6" height="27.3"/><rect x="914.3" y="32.7" width="4.6" height="22.7"/><rect x="921.4" y="35.4" width="4.6" height="17.2"/><rect x="928.6" y="37.7" width="4.6" height="12.7"/><rect x="935.7" y="36.3" width="4.6" height="15.5"/><rect x="942.9" y="18.2" width="4.6" height="51.6"/><rect x="950.0" y="24.5" width="4.6" height="39.0"/><rect x="957.1" y="29.8" width="4.6" height="28.4"/><rect x="964.3" y="32.7" width="4.6" height="22.6"/><rect x="971.4" y="32.6" width="4.6" height="22.8"/><rect x="978.6" y="33.3" width="4.6" height="21.4"/><rect x="985.7" y="31.6" width="4.6" height="24.7"/><rect x="992.9" y="36.2" width="4.6" height="15.5"/><rect x="1000.0" y="36.1" width="4.6" height="15.8"/><rect x="1007.1" y="35.6" width="4.6" height="16.7"/><rect x="1014.3" y="36.3" width="4.6" height="15.4"/><rect x="1021.4" y="38.1" width="4.6" height="11.9"/><rect x="1028.6" y="17.4" width="4.6" height="53.2"/><rect x="1035.7" y="17.0" width="4.6" height="53.9"/><rect x="1042.9" y="17.8" width="4.6" height="52.3"/><rect x="1050.0" y="24.4" width="4.6" height="39.3"/><rect x="1057.1" y="32.0" width="4.6" height="24.0"/><rect x="1064.3" y="32.5" width="4.6" height="23.0"/><rect x="1071.4" y="27.4" width="4.6" height="33.2"/><rect x="1078.6" y="30.1" width="4.6" height="27.8"/><rect x="1085.7" y="34.3" width="4.6" height="19.5"/><rect x="1092.9" y="36.6" width="4.6" height="14.7"/><rect x="1100.0" y="35.6" width="4.6" height="16.9"/><rect x="1107.1" y="35.0" width="4.6" height="17.9"/><rect x="1114.3" y="19.0" width="4.6" height="50.0"/><rect x="1121.4" y="27.0" width="4.6" height="34.0"/><rect x="1128.6" y="29.3" width="4.6" height="29.4"/><rect x="1135.7" y="30.6" width="4.6" height="26.8"/><rect x="1142.9" y="32.4" width="4.6" height="23.2"/><rect x="1150.0" y="35.1" width="4.6" height="17.7"/><rect x="1157.1" y="32.9" width="4.6" height="22.3"/><rect x="1164.3" y="34.0" width="4.6" height="20.0"/><rect x="1171.4" y="34.9" width="4.6" height="18.3"/><rect x="1178.6" y="36.5" width="4.6" height="14.9"/><rect x="1185.7" y="38.9" width="4.6" height="10.2"/><rect x="1192.9" y="37.5" width="4.6" height="13.1"/></svg>
+      </div>
+    </div>
+
+    <section class="footer-section">
+      <svg class="spectrum" viewBox="0 0 1200 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect style="--i:0" x="0.0" y="5.0" width="15" height="95.0"/><rect style="--i:1" x="21.4" y="5.0" width="15" height="95.0"/><rect style="--i:2" x="42.9" y="18.9" width="15" height="81.1"/><rect style="--i:3" x="64.3" y="9.7" width="15" height="90.3"/><rect style="--i:4" x="85.7" y="20.3" width="15" height="79.7"/><rect style="--i:5" x="107.1" y="33.7" width="15" height="66.3"/><rect style="--i:6" x="128.6" y="7.7" width="15" height="92.3"/><rect style="--i:7" x="150.0" y="20.1" width="15" height="79.9"/><rect style="--i:8" x="171.4" y="22.3" width="15" height="77.7"/><rect style="--i:9" x="192.9" y="12.7" width="15" height="87.3"/><rect style="--i:10" x="214.3" y="43.5" width="15" height="56.5"/><rect style="--i:11" x="235.7" y="37.0" width="15" height="63.0"/><rect style="--i:12" x="257.1" y="31.1" width="15" height="68.9"/><rect style="--i:13" x="278.6" y="45.9" width="15" height="54.1"/><rect style="--i:14" x="300.0" y="21.5" width="15" height="78.5"/><rect style="--i:15" x="321.4" y="30.5" width="15" height="69.5"/><rect style="--i:16" x="342.9" y="47.3" width="15" height="52.7"/><rect style="--i:17" x="364.3" y="34.7" width="15" height="65.3"/><rect style="--i:18" x="385.7" y="58.0" width="15" height="42.0"/><rect style="--i:19" x="407.1" y="54.1" width="15" height="45.9"/><rect style="--i:20" x="428.6" y="34.8" width="15" height="65.2"/><rect style="--i:21" x="450.0" y="52.4" width="15" height="47.6"/><rect style="--i:22" x="471.4" y="38.4" width="15" height="61.6"/><rect style="--i:23" x="492.9" y="43.0" width="15" height="57.0"/><rect style="--i:24" x="514.3" y="68.7" width="15" height="31.3"/><rect style="--i:25" x="535.7" y="52.0" width="15" height="48.0"/><rect style="--i:26" x="557.1" y="61.7" width="15" height="38.3"/><rect style="--i:27" x="578.6" y="62.9" width="15" height="37.1"/><rect style="--i:28" x="600.0" y="38.4" width="15" height="61.6"/><rect style="--i:29" x="621.4" y="59.1" width="15" height="40.9"/><rect style="--i:30" x="642.9" y="58.8" width="15" height="41.2"/><rect style="--i:31" x="664.3" y="55.6" width="15" height="44.4"/><rect style="--i:32" x="685.7" y="81.4" width="15" height="18.6"/><rect style="--i:33" x="707.1" y="62.2" width="15" height="37.8"/><rect style="--i:34" x="728.6" y="58.2" width="15" height="41.8"/><rect style="--i:35" x="750.0" y="68.6" width="15" height="31.4"/><rect style="--i:36" x="771.4" y="47.4" width="15" height="52.6"/><rect style="--i:37" x="792.9" y="67.6" width="15" height="32.4"/><rect style="--i:38" x="814.3" y="78.4" width="15" height="21.6"/><rect style="--i:39" x="835.7" y="64.2" width="15" height="35.8"/><rect style="--i:40" x="857.1" y="83.3" width="15" height="16.7"/><rect style="--i:41" x="878.6" y="67.3" width="15" height="32.7"/><rect style="--i:42" x="900.0" y="54.6" width="15" height="45.4"/><rect style="--i:43" x="921.4" y="75.7" width="15" height="24.3"/><rect style="--i:44" x="942.9" y="62.3" width="15" height="37.7"/><rect style="--i:45" x="964.3" y="75.2" width="15" height="24.8"/><rect style="--i:46" x="985.7" y="91.2" width="15" height="8.8"/><rect style="--i:47" x="1007.1" y="67.2" width="15" height="32.8"/><rect style="--i:48" x="1028.6" y="77.7" width="15" height="22.3"/><rect style="--i:49" x="1050.0" y="72.3" width="15" height="27.7"/><rect style="--i:50" x="1071.4" y="56.8" width="15" height="43.2"/><rect style="--i:51" x="1092.9" y="84.6" width="15" height="15.4"/><rect style="--i:52" x="1114.3" y="78.8" width="15" height="21.2"/><rect style="--i:53" x="1135.7" y="78.0" width="15" height="22.0"/><rect style="--i:54" x="1157.1" y="94.0" width="15" height="6.0"/><rect style="--i:55" x="1178.6" y="67.2" width="15" height="32.8"/></svg>
+      <p>Explorez mes pages pour découvrir mes projets, mes compétences et mes expériences. N'hésitez pas à me contacter pour en savoir plus.</p>
     </section>
-  </div>
+  </main>
 
   <script src="templates/script.js"></script>
 </body>
